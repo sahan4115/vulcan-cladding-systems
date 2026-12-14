@@ -361,7 +361,7 @@ if (recPlate) {
     meterEl.style.transform = `scaleX(${(n / hits.length).toFixed(3)})`;
     ctaEl.disabled = n === 0;
     hintEl.textContent = n === 0
-      ? 'Pick the evidence you need — it arrives in one email.'
+      ? 'Pick the documents you need and we will email them to you.'
       : n === hits.length
         ? 'The full pack. We send it with the datasheet as standard.'
         : `${n} selected — add more, or ask for these.`;
@@ -644,7 +644,7 @@ if (sbControls) {
     durab:   'ISO 12944-6:2018, C4 environments, over 25 years to first major maintenance — 10-year fade warranty',
     fixing:  'Concealed fixings throughout, with aluminium trims in a matching finish',
     support: `${o.rail}; Vulcan 25mm ZED section`,
-    lengths: "Cut to the project's setting-out",
+    lengths: 'Supplied in lengths up to 6.2m',
   });
 
   let first = true;

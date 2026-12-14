@@ -575,21 +575,21 @@ document.querySelector('.footer-up').addEventListener('click', () => scrollToPos
 const NBS_CLAUSES = {
   vulcalap: `NBS SOURCE CLAUSE (DRAFT - confirm the project clause with Vulcan before issue)
 System: VulcaLap(R) aluminium plank rainscreen cladding
-Manufacturer: Vulcan Cladding Systems - sales@vulcansystems.co.uk - 020 8681 0617
+Supplier: Vulcan Cladding Systems - sales@vulcansystems.co.uk - 020 8681 0617
 Reaction to fire: Classified A2-s1,d0 to BS EN 13501-1 (system classification, as tested)
 Profile: Single-extrusion aluminium plank - no combustible core
 Finish: Wood-grain or RAL polyester powder coat, Qualicoat approved
 Fixings: Secret-fixed, with aluminium trims in a matching finish`,
   vulcabar: `NBS SOURCE CLAUSE (DRAFT - confirm the project clause with Vulcan before issue)
 System: VulcaBar(R) aluminium bar cladding / facade screen
-Manufacturer: Vulcan Cladding Systems - sales@vulcansystems.co.uk - 020 8681 0617
+Supplier: Vulcan Cladding Systems - sales@vulcansystems.co.uk - 020 8681 0617
 Reaction to fire: Classified A2-s1,d0 to BS EN 13501-1 (system classification, as tested)
 Profile: Single-extrusion aluminium bar sections - no combustible core
 Finish: Wood-grain or RAL polyester powder coat, Qualicoat approved
 Fixings: Secret-fixed, with aluminium trims in a matching finish`,
   vulcaframe: `NBS SOURCE CLAUSE (DRAFT - confirm the project clause with Vulcan before issue)
 System: VulcaFrame(TM) modular aluminium screens
-Manufacturer: Vulcan Cladding Systems - sales@vulcansystems.co.uk - 020 8681 0617
+Supplier: Vulcan Cladding Systems - sales@vulcansystems.co.uk - 020 8681 0617
 Reaction to fire: Classified A2-s1,d0 to BS EN 13501-1 (system classification, as tested)
 Construction: Prefabricated offsite in 600 / 900 / 1200mm screens - no combustible core
 Substrates: Suitable over brick, steel, concrete or existing cladding

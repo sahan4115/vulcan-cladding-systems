@@ -68,7 +68,7 @@ if (recPlate) {
     meterEl.style.transform = `scaleX(${(n / hits.length).toFixed(3)})`;
     ctaEl.disabled = n === 0;
     hintEl.textContent = n === 0
-      ? 'Pick the evidence you need — it arrives in one email.'
+      ? 'Pick the documents you need and we will email them to you.'
       : n === hits.length
         ? 'The full pack. We send it with the brochure as standard.'
         : `${n} selected — add more, or ask for these.`;
