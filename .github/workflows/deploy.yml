@@ -27,6 +27,22 @@ jobs:
       - run: npm run build
         env:
           BASE_PATH: /${{ github.event.repository.name }}/
+      # Preview of the copy-fixes-preview branch at /<repo>/preview/.
+      # It never touches the main draft: if it fails, the main site still deploys.
+      - uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: copy-fixes-preview
+          path: preview-src
+      - name: Build preview
+        continue-on-error: true
+        working-directory: preview-src
+        run: |
+          npm ci
+          npm run build
+          cp -r dist ../dist/preview
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}/preview/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
