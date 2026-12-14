@@ -637,11 +637,11 @@ if (sbControls) {
   const CLAUSE = ({ p, o, f }) => ({
     system:  `VulcaLap® ${p.name} aluminium plank rainscreen cladding`,
     maker:   'Vulcan Cladding Systems — sales@vulcansystems.co.uk — 020 8681 0617',
-    profile: `Single aluminium extrusion, ${p.coverN} — no core, no laminate`,
+    profile: `Single aluminium extrusion, ${p.coverN} — no combustible core`,
     orient:  o.text,
     fire:    `Classified ${f.fire} to BS EN 13501-1 (system classification, as tested)`,
     finish:  f.text,
-    durab:   'ISO 12944-6:2018, C4 environments, 25 years — 10-year manufacturer warranty',
+    durab:   'ISO 12944-6:2018, C4 environments, over 25 years to first major maintenance — 10-year fade warranty',
     fixing:  'Concealed fixings throughout, with aluminium trims in a matching finish',
     support: `${o.rail}; Vulcan 25mm ZED section`,
     lengths: "Cut to the project's setting-out",
@@ -718,7 +718,7 @@ if (sbControls) {
     const { p, o, f } = read();
     const subject = encodeURIComponent(`Drawing files: VulcaLap ${p.name}`);
     const body = encodeURIComponent(
-      `Please send the CAD details, Revit family and typical drawings for:\n\n` +
+      `Please send the CAD details and typical drawings for:\n\n` +
       `Profile: VulcaLap ${p.name} (${p.coverN})\nOrientation: ${o.text}\nFinish: ${f.label}\n\n` +
       'Project:\nName:\nContact number:\n');
     (window.dataLayer = window.dataLayer || []).push({

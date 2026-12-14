@@ -146,7 +146,7 @@ export const FINISHES = {
     chip: '#3a3f43',
     color: '#394045',
     roughness: 0.5, metalness: 0.28,
-    note: 'Smooth matt polyester powder coat · 25-year durability to ISO 12944-6 (C4)',
+    note: 'Smooth matt polyester powder coat · over 25 years to first major maintenance, ISO 12944-6 (C4)',
   },
   silver: {
     label: 'Anodised Silver',

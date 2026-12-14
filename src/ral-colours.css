@@ -5,7 +5,7 @@
 
 .ral-find { margin-top: clamp(2rem, 4vw, 3rem); }
 .ral-search { display: grid; gap: 0.45rem; max-width: 26rem; }
-.ral-search-l { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.ral-search-l { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.02em; text-transform: none; color: var(--muted); }
 .ral-search input {
   font: inherit; font-size: 1rem; color: var(--ink); height: 52px; padding: 0 1rem;
   background: var(--paper); border: 1px solid rgba(14, 36, 52, 0.52); border-radius: 0;

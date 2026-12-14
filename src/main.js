@@ -577,23 +577,23 @@ const NBS_CLAUSES = {
 System: VulcaLap(R) aluminium plank rainscreen cladding
 Manufacturer: Vulcan Cladding Systems - sales@vulcansystems.co.uk - 020 8681 0617
 Reaction to fire: Classified A2-s1,d0 to BS EN 13501-1 (system classification, as tested)
-Profile: Single-extrusion aluminium plank - no core, no laminate
+Profile: Single-extrusion aluminium plank - no combustible core
 Finish: Wood-grain or RAL polyester powder coat, Qualicoat approved
-Fixings: Hidden fixings throughout, with aluminium trims in a matching finish`,
+Fixings: Secret-fixed, with aluminium trims in a matching finish`,
   vulcabar: `NBS SOURCE CLAUSE (DRAFT - confirm the project clause with Vulcan before issue)
 System: VulcaBar(R) aluminium bar cladding / facade screen
 Manufacturer: Vulcan Cladding Systems - sales@vulcansystems.co.uk - 020 8681 0617
 Reaction to fire: Classified A2-s1,d0 to BS EN 13501-1 (system classification, as tested)
-Profile: Single-extrusion aluminium bar sections - no core, no laminate
+Profile: Single-extrusion aluminium bar sections - no combustible core
 Finish: Wood-grain or RAL polyester powder coat, Qualicoat approved
-Fixings: Hidden fixings throughout, with aluminium trims in a matching finish`,
+Fixings: Secret-fixed, with aluminium trims in a matching finish`,
   vulcaframe: `NBS SOURCE CLAUSE (DRAFT - confirm the project clause with Vulcan before issue)
-System: VulcaFrame(TM) modular aluminium rainscreen cassettes
+System: VulcaFrame(TM) modular aluminium screens
 Manufacturer: Vulcan Cladding Systems - sales@vulcansystems.co.uk - 020 8681 0617
 Reaction to fire: Classified A2-s1,d0 to BS EN 13501-1 (system classification, as tested)
-Construction: Prefabricated offsite in 600 / 900 / 1200mm cassettes - no core, no laminate
+Construction: Prefabricated offsite in 600 / 900 / 1200mm screens - no combustible core
 Substrates: Suitable over brick, steel, concrete or existing cladding
-Fixings: Hidden fixings throughout, with aluminium trims in a matching finish`,
+Fixings: Secret-fixed, with aluminium trims in a matching finish`,
 };
 document.querySelectorAll('[data-nbs]').forEach((btn) => {
   const idle = btn.textContent;

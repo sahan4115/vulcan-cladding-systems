@@ -7,7 +7,7 @@
 /* ---------- hero: navy, split, the workshop photograph ---------- */
 .au-hero { background: var(--navy); color: var(--white); min-height: 100svh; display: grid; align-items: center; padding: calc(114px + clamp(1.5rem, 3vw, 2.5rem)) var(--pad) clamp(2.5rem, 5vw, 4rem); }
 .au-hero-grid { max-width: 1560px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
-.au-h1 { font-size: clamp(2.5rem, 5vw, 4.6rem); font-weight: 300; letter-spacing: -0.03em; line-height: 1.02; color: var(--white); max-width: 14ch; }
+.au-h1 { font-size: clamp(2.4rem, 4.4vw, 4rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.12; color: var(--white); max-width: 14ch; }
 .au-h1 strong { font-weight: 700; display: block; }
 .au-strap { margin-top: 1.4rem; max-width: 52ch; font-size: clamp(1rem, 1.25vw, 1.15rem); line-height: 1.7; color: rgba(244, 247, 250, 0.82); border-left: 2px solid rgba(167, 172, 216, 0.4); padding-left: 1.1rem; }
 .au-hero-facts { margin-top: 1.6rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.04em; color: var(--white); }
@@ -49,7 +49,7 @@
 .au-how-shot figcaption { margin-top: 0.7rem; font-size: 0.8rem; color: var(--muted); }
 .au-kit { margin-top: clamp(1.5rem, 3vw, 2.5rem); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--hairline); border: 1px solid var(--hairline); }
 .au-kit > div { background: var(--white); padding: clamp(1.2rem, 2.2vw, 1.8rem); }
-.au-kit h3 { font-size: 0.74rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--blue); }
+.au-kit h3 { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.02em; text-transform: none; color: var(--blue); }
 .au-kit ul { list-style: none; margin: 0.9rem 0 0; padding: 0; display: grid; gap: 0.45rem; }
 .au-kit li { position: relative; padding-left: 1.1rem; font-size: 0.95rem; color: var(--ink); }
 .au-kit li::before { content: ''; position: absolute; left: 0; top: 0.5em; width: 7px; height: 9px; background: var(--lblue); transform: skewX(-18deg); }
@@ -118,7 +118,7 @@ html:not(.js) .au-visit-shot, html.reduced .au-visit-shot { clip-path: none; }
 .au-visit-copy > p { color: var(--muted); margin-top: 1.4rem; max-width: 50ch; }
 .au-visit-facts { margin: 1.8rem 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--hairline); border: 1px solid var(--hairline); }
 .au-visit-facts div { background: var(--paper); padding: 1rem 1.1rem; }
-.au-visit-facts dt { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.au-visit-facts dt { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.02em; text-transform: none; color: var(--muted); }
 .au-visit-facts dd { margin: 0.4rem 0 0; font-size: 0.95rem; line-height: 1.55; color: var(--ink); }
 .au-visit-facts a { color: var(--ink); }
 .au-dim { color: var(--muted); font-size: 0.86rem; }

@@ -46,9 +46,9 @@ body {
 img { display: block; max-width: 100%; }
 a { color: inherit; }
 
-h1, h2, h3 { font-weight: 300; line-height: 1.06; letter-spacing: -0.045em; text-wrap: balance; }
+h1, h2, h3 { font-weight: 400; line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
 h1 strong, h2 strong, h3 strong { font-weight: 700; }
-h2 { font-size: clamp(2.4rem, 5.4vw, 4.4rem); }
+h2 { font-size: clamp(2rem, 3.6vw, 3.2rem); }
 p { max-width: 60ch; line-height: 1.68; text-wrap: pretty; }
 
 .skip-link {
@@ -199,7 +199,7 @@ html.js.reduced .preloader, html.js .preloader.done { display: none; }
 .nav-drop-menu a sup { font-size: 0.6em; font-weight: 400; }
 .nav-drop-menu a span {
   display: block; margin-top: 0.15rem;
-  font-size: 0.68rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+  font-size: 0.76rem; font-weight: 600; letter-spacing: 0.02em; text-transform: none;
   color: var(--muted); transition: color 0.3s var(--ease);
 }
 /* the skewed plank slides in on hover — same mark as the footer links */
@@ -253,7 +253,7 @@ html.js.reduced .preloader, html.js .preloader.done { display: none; }
 .marquee:hover .marquee-track { animation-play-state: paused; }
 .marquee-track span {
   display: flex; align-items: center; white-space: nowrap;
-  font-size: 0.92rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase;
+  font-size: 0.92rem; font-weight: 600; letter-spacing: 0.02em; text-transform: none;
   color: var(--white);
 }
 /* the brand's skewed plank as the separator */
@@ -295,7 +295,7 @@ html.js.reduced .statement-text .w { opacity: 1; }
   background: linear-gradient(to top, rgba(4, 38, 61, 0.82), rgba(4, 38, 61, 0.05) 55%);
 }
 .hpan-info { position: relative; z-index: 2; color: var(--white); padding: clamp(1.5rem, 3vw, 2.8rem); display: grid; gap: 0.65rem; }
-.hpan-info h3 { font-size: clamp(2.2rem, 4.4vw, 4rem); font-weight: 700; }
+.hpan-info h3 { font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 700; }
 .hpan-info sup { font-size: 0.4em; font-weight: 400; }
 .hpan-desc { color: rgba(255, 255, 255, 0.88); max-width: 44ch; line-height: 1.7; }
 .hpan-info .btn { justify-self: start; margin-top: 0.9rem; }
@@ -321,7 +321,7 @@ html.js.reduced .statement-text .w { opacity: 1; }
 }
 .plank-tab strong { font-size: clamp(1rem, 1.4vw, 1.2rem); font-weight: 600; letter-spacing: -0.01em; }
 .plank-tab sup { font-size: 0.55em; font-weight: 400; }
-.plank-tab span { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.7; }
+.plank-tab span { font-size: 0.76rem; font-weight: 600; letter-spacing: 0.02em; text-transform: none; opacity: 0.7; }
 /* the skewed plank slides in under the chosen system */
 .plank-tab::after {
   content: ''; width: 38px; height: 6px; margin-top: 0.45rem;
@@ -372,7 +372,7 @@ html.js.reduced .statement-text .w { opacity: 1; }
 .plank-stage canvas:active { cursor: grabbing; }
 .plank-hint {
   position: absolute; bottom: 0.6rem; left: 50%; transform: translateX(-50%);
-  font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+  font-size: 0.78rem; font-weight: 600; letter-spacing: 0.02em; text-transform: none;
   color: var(--muted); opacity: 0.7; pointer-events: none;
 }
 
@@ -432,8 +432,8 @@ html.js.reduced .statement-text .w { opacity: 1; }
   gap: 2rem; flex-wrap: wrap; margin-bottom: clamp(1.5rem, 4vh, 3rem);
 }
 .steps-hint {
-  display: none; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em;
-  text-transform: uppercase; color: var(--muted); opacity: 0.7;
+  display: none; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.02em;
+  text-transform: none; color: var(--muted); opacity: 0.7;
 }
 .steps.dial-mode .steps-hint { display: block; }
 
@@ -503,7 +503,7 @@ html.js.reduced .statement-text .w { opacity: 1; }
    (reverses the earlier no-kicker rule; remove by deleting .eyebrow elements + this block).
    Follows the site's existing uppercase micro-label voice (0.12em tracking). */
 p.eyebrow {
-  font-size: 0.74rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+  font-size: 0.76rem; font-weight: 600; letter-spacing: 0.02em; text-transform: none;
   color: var(--blue); margin: 0 0 1.15rem; max-width: none;
 }
 .hpan-intro .eyebrow, .certs-copy .eyebrow, .finish-overlay .eyebrow { color: var(--lblue); }
@@ -529,7 +529,7 @@ p.eyebrow {
 /* D1(b): 400 Series sub-variant tag on the VulcaBar panel */
 .series-tag {
   display: inline-flex; align-items: center; gap: 0.55rem; width: fit-content;
-  font-size: 0.7rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+  font-size: 0.76rem; font-weight: 600; letter-spacing: 0.02em; text-transform: none;
   color: var(--white); padding: 0.45rem 0.8rem;
   /* solid navy backing so the chip reads over any photo, light timber included */
   background: rgba(4, 38, 61, 0.62);
@@ -700,7 +700,7 @@ p.eyebrow {
 }
 .contact-wall { position: absolute; inset: 0; width: 100%; height: 100%; }
 .contact-inner { position: relative; z-index: 2; max-width: 1560px; margin: 0 auto; display: grid; justify-items: center; }
-.contact-title { color: var(--white); font-size: clamp(2.8rem, 7vw, 6rem); line-height: 1.02; letter-spacing: -0.05em; }
+.contact-title { color: var(--white); font-size: clamp(2.4rem, 4.4vw, 4rem); line-height: 1.12; letter-spacing: -0.02em; }
 .ct-line { display: block; }
 .contact-inner > p { color: rgba(255, 255, 255, 0.78); margin: 1.9rem auto 0; line-height: 1.75; max-width: 46ch; }
 .contact-cta-wrap { margin-top: 3rem; }
@@ -735,7 +735,7 @@ p.eyebrow {
 .footer-certs { margin-top: 1.5rem; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em; color: var(--lblue); opacity: 0.85; }
 .footer-col { display: flex; flex-direction: column; align-items: flex-start; gap: 0.9rem; }
 .footer-col h3 {
-  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase;
+  font-size: 0.76rem; font-weight: 600; letter-spacing: 0.02em; text-transform: none;
   color: var(--lblue); margin-bottom: 0.7rem;
 }
 .footer-col a, .footer-col .f-soon {
