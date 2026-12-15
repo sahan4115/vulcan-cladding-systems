@@ -47,7 +47,7 @@ jobs:
       - uses: actions/checkout@v4
         continue-on-error: true
         with:
-          ref: backup/ray-draft-2026-12-14
+          ref: ray-draft-backup
           path: backup-src
       - name: Build backup
         continue-on-error: true
