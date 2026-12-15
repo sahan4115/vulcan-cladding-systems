@@ -43,6 +43,21 @@ jobs:
           cp -r dist ../dist/preview
         env:
           BASE_PATH: /${{ github.event.repository.name }}/preview/
+      # Backup of Ray's draft as it was before the copy fixes, at /<repo>/backup/.
+      - uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: backup/ray-draft-2026-12-14
+          path: backup-src
+      - name: Build backup
+        continue-on-error: true
+        working-directory: backup-src
+        run: |
+          npm ci
+          npm run build
+          cp -r dist ../dist/backup
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}/backup/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
