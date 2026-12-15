@@ -132,14 +132,14 @@ export const FINISHES = {
     chip: '#a26a41',
     wood: { base: '#96613a', dark: '#64402a', light: '#b98a52' },
     roughness: 0.56, metalness: 0.14,
-    note: 'Wood-effect powder coat · one of 11 timber looks · A2 fire-rated',
+    note: 'Wood-effect powder coat · one of 17 timber looks · A2 fire-rated',
   },
   oak: {
     label: 'Dark Oak',
     chip: '#4a3423',
     wood: { base: '#503a26', dark: '#332415', light: '#7a5c3a' },
     roughness: 0.58, metalness: 0.14,
-    note: 'Wood-effect powder coat · one of 11 timber looks · A2 fire-rated',
+    note: 'Wood-effect powder coat · one of 17 timber looks · A2 fire-rated',
   },
   anthracite: {
     label: 'Anthracite',

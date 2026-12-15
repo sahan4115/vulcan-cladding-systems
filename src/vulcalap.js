@@ -611,7 +611,7 @@ const SB_ORIENT = {
 };
 const SB_FINISH = {
   wood:  { label: 'Wood-effect', fire: 'A2-s1,d0',
-           text: 'Wood-grain polyester powder coat, Qualicoat approved — 11 timber looks' },
+           text: 'Wood-grain polyester powder coat, Qualicoat approved — 17 timber looks' },
   ral:   { label: 'RAL colour', fire: 'A2-s1,d0',
            text: 'Polyester powder coat to any RAL colour, Qualicoat approved' },
   anod:  { label: 'Anodised', fire: 'A1',
