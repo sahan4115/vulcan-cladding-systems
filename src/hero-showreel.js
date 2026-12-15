@@ -16,7 +16,7 @@ const SHOTS = [
   { t: 20.0, m: 1 },
 ];
 
-const KICKERS = ['A2 fire-rated · CWCT tested', 'The character of natural timber'];
+const KICKERS = ['A2-s1,d0 fire rated · ISO 9001 and ISO 14001', 'The character of natural timber'];
 
 export function initShowreel(stage, { reduce = false } = {}) {
   if (!stage) return;

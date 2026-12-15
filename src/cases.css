@@ -25,7 +25,7 @@
   display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
   gap: clamp(1.2rem, 5vw, 5rem); align-items: end;
 }
-.reg-hero h1 { font-size: clamp(2.8rem, 6.6vw, 5.8rem); max-width: 13ch; }
+.reg-hero h1 { font-size: clamp(2.4rem, 4.4vw, 4rem); max-width: 13ch; }
 .reg-hero-lede { color: var(--muted); max-width: 46ch; padding-bottom: 0.5rem; }
 
 /* ---------- The tabs ---------------------------------------------------
@@ -80,7 +80,7 @@ a.cc:hover .cc-shot img, a.cc:focus-visible .cc-shot img { transform: scale(1.05
 .cc-body { flex: 1 1 auto; display: flex; flex-direction: column; padding: clamp(1.1rem, 2vw, 1.5rem); }
 .cc-top { display: flex; align-items: baseline; justify-content: space-between; gap: 0.8rem; }
 .cc-ref { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; color: var(--blue); font-variant-numeric: tabular-nums; }
-.cc-tag { font-size: 0.64rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.cc-tag { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.02em; text-transform: none; color: var(--muted); }
 a.cc .cc-tag { color: var(--ink); }
 a.cc .cc-tag::before {
   content: ''; display: inline-block; width: 7px; height: 9px; margin-right: 0.4rem;
@@ -93,7 +93,7 @@ a.cc .cc-tag::before {
   gap: 0 clamp(1rem, 2vw, 1.9rem); margin: clamp(1rem, 2vw, 1.3rem) 0 0;
   padding-top: 0.85rem; border-top: 1px solid var(--hairline);
 }
-.cc-meta dt { font-size: 0.6rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.cc-meta dt { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.02em; text-transform: none; color: var(--muted); }
 .cc-meta dd { grid-row: 2; margin: 0.2rem 0 0; font-size: 0.82rem; color: var(--ink); font-variant-numeric: tabular-nums; }
 .cc-go {
   display: inline-flex; align-items: center; gap: 0.5rem; margin-top: auto; padding-top: clamp(1rem, 2vw, 1.3rem);
@@ -123,15 +123,15 @@ html:not(.js) .tabs { display: none; }
   background: linear-gradient(to top, rgba(2, 20, 33, 0.84) 0%, rgba(2, 20, 33, 0.26) 44%, rgba(2, 20, 33, 0.12) 100%);
 }
 .cs-hero-inner { position: relative; z-index: 1; width: 100%; padding: clamp(8rem, 16vh, 11rem) var(--gutter) clamp(2.6rem, 5vh, 4rem); }
-.cs-kicker { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--lblue); font-variant-numeric: tabular-nums; }
-.cs-hero h1 { color: var(--white); font-size: clamp(3rem, 7.4vw, 6.4rem); margin-top: 0.7rem; }
+.cs-kicker { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.02em; text-transform: none; color: var(--lblue); font-variant-numeric: tabular-nums; }
+.cs-hero h1 { color: var(--white); font-size: clamp(2.4rem, 4.6vw, 4.2rem); margin-top: 0.7rem; }
 .cs-hero-loc { color: rgba(255, 255, 255, 0.84); font-size: clamp(1rem, 1.5vw, 1.22rem); margin-top: 0.7rem; max-width: 46ch; }
 
 .cs-block { background: var(--white); border-bottom: 1px solid var(--hairline); }
 .cs-block dl { max-width: 1560px; margin: 0 auto; padding: 0 var(--pad); display: grid; grid-template-columns: repeat(6, 1fr); }
 .cs-block .cell { padding: 1.05rem 1.2rem 1.15rem; border-left: 1px solid var(--hairline); }
 .cs-block .cell:last-child { border-right: 1px solid var(--hairline); }
-.cs-block dt { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.cs-block dt { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.02em; text-transform: none; color: var(--muted); }
 .cs-block dd { font-size: 0.95rem; color: var(--ink); margin-top: 0.3rem; font-variant-numeric: tabular-nums; }
 
 /* ---------- 01 The brief: typographic, no picture -----------------------
@@ -165,7 +165,7 @@ html:not(.js) .tabs { display: none; }
 .gal-inner { max-width: 1560px; margin: 0 auto; }
 .gal-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; margin-bottom: clamp(1.6rem, 3vw, 2.4rem); }
 .gal h2 { font-size: clamp(2rem, 4.2vw, 3.6rem); }
-.gal-head p { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.gal-head p { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.02em; text-transform: none; color: var(--muted); }
 .gal-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1rem, 2vw, 1.6rem); }
 .gal-item { margin: 0; }
 .gal-item--wide { grid-column: span 2; }
@@ -181,7 +181,7 @@ html:not(.js) .tabs { display: none; }
 .cs-record table { width: 100%; border-collapse: collapse; margin-top: clamp(1.6rem, 3vw, 2.4rem); background: var(--white); border: 1px solid var(--hairline); }
 .cs-record th, .cs-record td { text-align: left; padding: 1rem 1.3rem; border-bottom: 1px solid var(--hairline); }
 .cs-record tr:last-child th, .cs-record tr:last-child td { border-bottom: 0; }
-.cs-record th { width: 36%; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); vertical-align: top; padding-top: 1.2rem; }
+.cs-record th { width: 36%; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.02em; text-transform: none; color: var(--muted); vertical-align: top; padding-top: 1.2rem; }
 .cs-record td { font-size: 1rem; color: var(--ink); font-variant-numeric: tabular-nums; }
 .cs-record td small { display: block; font-size: 0.78rem; color: var(--muted); margin-top: 0.25rem; }
 .cs-record-note { margin-top: 1rem; font-size: 0.78rem; color: var(--muted); opacity: 0.9; max-width: 64ch; }
@@ -193,10 +193,10 @@ html:not(.js) .tabs { display: none; }
 .cs-spec-copy p { color: var(--muted); margin-top: 1.3rem; max-width: 50ch; }
 .cs-ctas { display: flex; gap: 0.9rem; flex-wrap: wrap; margin-top: 1.8rem; }
 .cs-spec-sheet { border: 1px solid var(--hairline); background: var(--paper); padding: clamp(1.4rem, 2.6vw, 2rem); }
-.cs-spec-sheet h3 { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.cs-spec-sheet h3 { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.02em; text-transform: none; color: var(--muted); }
 .cs-spec-sheet ol { list-style: none; margin: 1.1rem 0 0; padding: 0; }
 .cs-spec-sheet li { display: flex; gap: 1rem; padding: 0.75rem 0; border-top: 1px solid var(--hairline); font-size: 0.94rem; color: var(--ink); }
-.cs-spec-sheet li b { flex: none; width: 8.5rem; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); padding-top: 0.2em; }
+.cs-spec-sheet li b { flex: none; width: 8.5rem; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.02em; text-transform: none; color: var(--muted); padding-top: 0.2em; }
 .cs-spec-sheet li span { font-variant-numeric: tabular-nums; }
 
 /* ---------- Next file ---------------------------------------------------- */
@@ -204,7 +204,7 @@ html:not(.js) .tabs { display: none; }
 .cs-next img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.42; transition: opacity 0.6s var(--ease), transform 0.9s var(--ease); }
 .cs-next:hover img, .cs-next:focus-visible img { opacity: 0.58; transform: scale(1.03); }
 .cs-next-inner { position: relative; z-index: 1; max-width: 1560px; margin: 0 auto; padding: clamp(3.4rem, 8vw, 6rem) var(--pad); }
-.cs-next-kicker { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--lblue); }
+.cs-next-kicker { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.02em; text-transform: none; color: var(--lblue); }
 .cs-next strong { display: block; color: var(--white); font-size: clamp(2rem, 4.6vw, 4rem); font-weight: 300; letter-spacing: -0.04em; margin-top: 0.5rem; }
 .cs-next strong b { font-weight: 700; }
 .cs-next .btn-arrow { color: var(--white); }

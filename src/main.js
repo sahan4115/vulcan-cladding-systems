@@ -211,6 +211,7 @@ if (!reduce && stepsSec && dialStage) {
   /* cards ride a level horizontal track (upright, equal heights);
      only the tick gauge below them rotates as the dial */
   let R, Rtick, stepDeg, cardSpacing, cardY;
+  let mobDial = false;
   const rot = { r: 0 };
   let active = -1;
   const applyDial = () => {
@@ -226,11 +227,22 @@ if (!reduce && stepsSec && dialStage) {
       const s = Math.max(0.74, 1 - Math.abs(d) * 0.2);
       c.style.transform = `translate(-50%,0) translateX(${d * cardSpacing}px) scale(${s})`;
       c.classList.toggle('on', i === act);
+      /* on phones only the active card shows, so a card part way off the stage
+         is never seen half cut off by the edge */
+      if (mobDial) {
+        const o = Math.max(0, 1 - Math.abs(d) * 1.6);
+        c.style.opacity = o.toFixed(3);
+        c.style.visibility = o < 0.02 ? 'hidden' : '';
+      } else {
+        c.style.opacity = '';
+        c.style.visibility = '';
+      }
     });
     tickEls.forEach((t, i) => t.classList.toggle('fill', tickAngles[i] + rot.r <= 0.01));
   };
   const dialLayout = () => {
     const mob = innerWidth < 700;
+    mobDial = mob;
     R = mob ? Math.max(560, innerWidth * 1.45) : Math.min(1100, Math.max(820, innerWidth * 0.78));
     Rtick = R - (mob ? 115 : 140);
     stepDeg = mob ? 22 : 21; /* 4 cards: keep rotation (stepDeg * 3) within the ±66° tick arc */
@@ -575,25 +587,25 @@ document.querySelector('.footer-up').addEventListener('click', () => scrollToPos
 const NBS_CLAUSES = {
   vulcalap: `NBS SOURCE CLAUSE (DRAFT - confirm the project clause with Vulcan before issue)
 System: VulcaLap(R) aluminium plank rainscreen cladding
-Manufacturer: Vulcan Cladding Systems - sales@vulcansystems.co.uk - 020 8681 0617
+Supplier: Vulcan Cladding Systems - sales@vulcansystems.co.uk - 020 8681 0617
 Reaction to fire: Classified A2-s1,d0 to BS EN 13501-1 (system classification, as tested)
-Profile: Single-extrusion aluminium plank - no core, no laminate
+Profile: Single-extrusion aluminium plank - no combustible core
 Finish: Wood-grain or RAL polyester powder coat, Qualicoat approved
-Fixings: Hidden fixings throughout, with aluminium trims in a matching finish`,
+Fixings: Secret-fixed, with aluminium trims in a matching finish`,
   vulcabar: `NBS SOURCE CLAUSE (DRAFT - confirm the project clause with Vulcan before issue)
 System: VulcaBar(R) aluminium bar cladding / facade screen
-Manufacturer: Vulcan Cladding Systems - sales@vulcansystems.co.uk - 020 8681 0617
+Supplier: Vulcan Cladding Systems - sales@vulcansystems.co.uk - 020 8681 0617
 Reaction to fire: Classified A2-s1,d0 to BS EN 13501-1 (system classification, as tested)
-Profile: Single-extrusion aluminium bar sections - no core, no laminate
+Profile: Single-extrusion aluminium bar sections - no combustible core
 Finish: Wood-grain or RAL polyester powder coat, Qualicoat approved
-Fixings: Hidden fixings throughout, with aluminium trims in a matching finish`,
+Fixings: Secret-fixed, with aluminium trims in a matching finish`,
   vulcaframe: `NBS SOURCE CLAUSE (DRAFT - confirm the project clause with Vulcan before issue)
-System: VulcaFrame(TM) modular aluminium rainscreen cassettes
-Manufacturer: Vulcan Cladding Systems - sales@vulcansystems.co.uk - 020 8681 0617
-Reaction to fire: Classified A2-s1,d0 to BS EN 13501-1 (system classification, as tested)
-Construction: Prefabricated offsite in 600 / 900 / 1200mm cassettes - no core, no laminate
+System: VulcaFrame(TM) modular aluminium screens
+Supplier: Vulcan Cladding Systems - sales@vulcansystems.co.uk - 020 8681 0617
+Reaction to fire: A2 fire rated (confirm the classification with Vulcan)
+Construction: Prefabricated offsite in 600 / 900 / 1200mm screens - no combustible core
 Substrates: Suitable over brick, steel, concrete or existing cladding
-Fixings: Hidden fixings throughout, with aluminium trims in a matching finish`,
+Fixings: Secret-fixed, with aluminium trims in a matching finish`,
 };
 document.querySelectorAll('[data-nbs]').forEach((btn) => {
   const idle = btn.textContent;

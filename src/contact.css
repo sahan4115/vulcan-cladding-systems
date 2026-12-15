@@ -13,8 +13,8 @@
 .ct-hero-inner { max-width: 1560px; margin: 0 auto; }
 .ct-hero h1 {
   color: var(--white);
-  font-size: clamp(2.6rem, 7vw, 5.6rem);
-  line-height: 1.02; letter-spacing: -0.04em;
+  font-size: clamp(2.4rem, 4.4vw, 4rem);
+  line-height: 1.12; letter-spacing: -0.02em;
   max-width: 16ch; text-wrap: balance;
 }
 .ct-hero h1 strong { color: var(--lblue); font-weight: 700; }
@@ -40,8 +40,8 @@
 }
 .ct-direct li:last-child { border-bottom: 0; padding-bottom: 0; }
 .ct-direct span {
-  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em;
-  text-transform: uppercase; color: var(--muted);
+  font-size: 0.76rem; font-weight: 700; letter-spacing: 0.02em;
+  text-transform: none; color: var(--muted);
 }
 .ct-direct address {
   font-style: normal; font-size: clamp(1rem, 1.5vw, 1.22rem);
@@ -74,8 +74,8 @@
 .ct-field { display: grid; gap: 0.55rem; align-content: start; }
 .ct-field--wide { grid-column: 1 / -1; }
 .ct-field label {
-  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em;
-  text-transform: uppercase; color: var(--ink);
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.02em;
+  text-transform: none; color: var(--ink);
 }
 .ct-field label i {
   font-style: normal; font-weight: 400; letter-spacing: 0.04em;
